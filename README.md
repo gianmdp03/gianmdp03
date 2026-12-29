@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=180&section=header&text=Gianluca%20Castorina&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%26%20Co-Founder%20%40bycode-software&descAlignY=60&descSize=18&animation=fadeIn" alt="Gianluca Castorina Banner" />
+  <img width="100%" src="./assets/banner.svg" alt="Gianluca Castorina Banner" />
 
   <br />
 
