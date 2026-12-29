@@ -1,47 +1,76 @@
-# Hi, I'm Gianluca Castorina 👋
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:312E81,100:4F46E5&height=180&section=header&text=Gianluca%20Castorina&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Engineer%20%26%20Co-Founder%20%40bycode-software&descAlignY=60&descSize=18&animation=fadeIn" alt="Gianluca Castorina Banner" />
 
-**Full Stack Developer** from Mar del Plata, Argentina — focused on building reliable, production-grade backends, clean web applications, and SaaS systems that connect solid engineering with real business logic.
+  <br />
 
-Currently building [**Bycode Software**](https://bycode.com.ar), an ecosystem of cloud products including **Pointly** (loyalty & rewards), **DoctorChart** (electronic health records), and **Bycode Studio** (high-performance commercial websites).
+  <a href="https://github.com/bycode-software">
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3200&pause=1100&color=6366F1&center=true&vCenter=true&width=760&lines=Full-Stack+Engineer+%26+Co-Founder+at+Bycode+Software;Building+Multi-Tenant+SaaS+with+Go%2C+TypeScript+%26+PostgreSQL+19;High-Performance+Web%2C+Mobile+%26+Distributed+Systems" alt="Typing SVG" />
+  </a>
+
+  <p>
+    <a href="https://bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Software-bycode.com.ar-0F172A?style=flat-square" alt="Bycode Software" /></a>
+    <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Studio-studio.bycode.com.ar-4F46E5?style=flat-square" alt="Bycode Studio" /></a>
+    <a href="https://github.com/bycode-software"><img src="https://img.shields.io/badge/GitHub-bycode--software-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Org" /></a>
+    <a href="mailto:gcastorina234@gmail.com"><img src="https://img.shields.io/badge/Email-gcastorina234%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  </p>
+</div>
 
 ---
 
-### 🛠️ Tech Stack
+Co-Founder & Full-Stack Engineer at **[Bycode Software](https://github.com/bycode-software)**, based in Argentina. I design and ship **multi-tenant SaaS platforms**, resilient **Go / Node.js / Java** backends, and high-performance **web and mobile applications** backed by **PostgreSQL 19**. My focus is clean architecture, database-enforced isolation, predictable performance, and software that solves real operational problems.
+
+- Company: [bycode.com.ar](https://bycode.com.ar) · Custom Engineering: [studio.bycode.com.ar](https://studio.bycode.com.ar)
+- Organization: [github.com/bycode-software](https://github.com/bycode-software) · Contact: [gcastorina234@gmail.com](mailto:gcastorina234@gmail.com)
+
+---
+
+## Featured Work
+
+| Product | Domain | Overview | Links |
+| :--- | :--- | :--- | :--- |
+| **[DoctorChart](https://github.com/bycode-software/doctorchart)** | HealthTech SaaS | Multi-tenant medical practice management & EHR with PostgreSQL 19 RLS, immutable clinical snapshots, and deterministic PDF workflows | [Architecture](https://github.com/bycode-software/doctorchart) · [Website](https://doctorchart.bycode.com.ar) |
+| **[Pointly](https://github.com/bycode-software/pointly)** | Loyalty SaaS (B2B2C) | Multi-tenant customer loyalty platform with real-time PostgreSQL points ledger, expiration tracking, and passwordless customer wallet | [Architecture](https://github.com/bycode-software/pointly) · [Website](https://pointly.bycode.com.ar) |
+| **[Bycode Studio](https://github.com/bycode-software/bycode-studio)** | Custom Engineering | Ultra-fast landing pages, corporate websites, custom web platforms, cross-platform Expo mobile apps, and full-stack SaaS MVPs | [Overview](https://github.com/bycode-software/bycode-studio) · [Website](https://studio.bycode.com.ar) |
+
+---
+
+## Tech Stack
 
 | Area | Technologies |
 | :--- | :--- |
-| **Backend** | ![Go](https://img.shields.io/badge/Go_1.27-00ADD8?style=flat-square&logo=go&logoColor=white) ![Java](https://img.shields.io/badge/Java_25-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white) |
-| **Frontend** | ![Angular](https://img.shields.io/badge/Angular_22-DD0031?style=flat-square&logo=angular&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
-| **Mobile** | ![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
-| **Data & Cloud** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL_18-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase_Auth-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Backend** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
+| **Frontend & Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
+| **Database** | ![PostgreSQL 19](https://img.shields.io/badge/PostgreSQL_19-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
 
 ---
 
-### 🚀 Featured Public Projects
+## GitHub Activity
 
-| Project | Stack | Description |
-| :--- | :--- | :--- |
-| [**DoctorChart App**](https://github.com/gianmdp03/doctorchart-app) | Angular 22 · TypeScript · Tailwind · D3 | Specialty-aware electronic health records (EHR), WHO growth charts & clinical workflows |
-| [**DoctorChart Backend**](https://github.com/gianmdp03/doctorchart-backend) | Go 1.27 · PostgreSQL RLS | Production EHR API with database-level Row-Level Security, PDFs & private study storage |
-| [**Bycode Studio**](https://github.com/gianmdp03/bycode-studio-frontend) | Astro 7 · Preact · Tailwind 4 | Commercial static site with interactive price estimator and 3 independent sector demos |
-| [**Go Agent Skills**](https://github.com/gianmdp03/go-agent-skills) | Agent Skills · Go · Spring Boot | Reusable AI agent skills for idiomatic Go backends and Spring Boot → Go migrations |
-| [**NutriControl**](https://github.com/gianmdp03/backend-nutricontrol) | Spring Boot 4 · Next.js 16 | Full-stack nutrition clinic management ([frontend](https://github.com/gianmdp03/frontend-nutricontrol)) |
-| [**Portfolio**](https://github.com/gianmdp03/next-portfolio) | Next.js 16 · React 19 · Tailwind 4 | Multilingual personal developer portfolio |
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
+    <img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" width="95%" />
+  </picture>
+  <br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
+    <img alt="GitHub Stats" src="./profile-summary-card-output/default/3-stats.svg" width="47%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
+    <img alt="Most Commit Languages" src="./profile-summary-card-output/default/2-most-commit-language.svg" width="47%" />
+  </picture>
+</div>
 
----
+<br />
 
-### 🔭 What I'm Working On
-
-- Scaling **Bycode Software**'s Go 1.27 + PostgreSQL microservices stack and Angular 22 applications.
-- Splitting public marketing sites into dedicated **Astro** landings for maximum performance and SEO.
-- Building native mobile experiences with **React Native & Expo**.
-- Designing durable, secure architectures (RLS, idempotency keys, transactional outboxes, strict JWT/JWKS validation).
-
----
-
-### 📫 Connect with Me
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-gianlucacastorina.vercel.app-111827?style=flat-square&logo=vercel&logoColor=white)](https://gianlucacastorina.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-gianluca--castorina-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gianluca-castorina)
-[![Email](https://img.shields.io/badge/Email-gcastorina234%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:gcastorina234@gmail.com)
-[![Bycode](https://img.shields.io/badge/Bycode-bycode.com.ar-2563EB?style=flat-square)](https://bycode.com.ar)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</div>
