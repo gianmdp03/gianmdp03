@@ -26,6 +26,11 @@ jobs:
           THEME: default
           AUTO_PUSH: false
 
+      - name: Preserve default theme cards
+        run: |
+          rm -rf /tmp/cards-default
+          cp -r profile-summary-card-output/default /tmp/cards-default
+
       - name: Generate summary cards (github_dark theme)
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
@@ -35,6 +40,11 @@ jobs:
           UTC_OFFSET: -3
           THEME: github_dark
           AUTO_PUSH: false
+
+      - name: Restore default theme cards alongside github_dark
+        run: |
+          rm -rf profile-summary-card-output/default
+          cp -r /tmp/cards-default profile-summary-card-output/default
 
       - name: Commit generated SVGs
         run: |
