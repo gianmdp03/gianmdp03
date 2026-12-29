@@ -16,14 +16,25 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate summary cards (default & github_dark)
+      - name: Generate summary cards (default light theme)
         uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         with:
           USERNAME: ${{ github.repository_owner }}
           UTC_OFFSET: -3
-          THEME: default,github_dark
+          THEME: default
+          AUTO_PUSH: false
+
+      - name: Generate summary cards (github_dark theme)
+        uses: vn7n24fzkq/github-profile-summary-cards@release
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          USERNAME: ${{ github.repository_owner }}
+          UTC_OFFSET: -3
+          THEME: github_dark
+          AUTO_PUSH: false
 
       - name: Commit generated SVGs
         run: |
