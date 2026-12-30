@@ -160,37 +160,3 @@
     </td>
   </tr>
 </table>
-
-<br />
-<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
-
-## GitHub Activity
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" width="96%" />
-  </picture>
-  <br />
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/3-stats.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/3-stats.svg" />
-    <img alt="GitHub Stats" src="./profile-summary-card-output/default/3-stats.svg" width="47%" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/2-most-commit-language.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/2-most-commit-language.svg" />
-    <img alt="Most Commit Languages" src="./profile-summary-card-output/default/2-most-commit-language.svg" width="47%" />
-  </picture>
-</div>
-
-<br />
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake.svg" />
-    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/gianmdp03/gianmdp03/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</div>
