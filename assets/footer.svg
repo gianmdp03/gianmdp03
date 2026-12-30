@@ -1,0 +1,24 @@
+<svg width="1200" height="84" viewBox="0 0 1200 84" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer banner">
+  <defs>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="50%" stop-color="#0F2038"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="fwave" x1="0" y1="0" x2="1200" y2="84" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#4F46E5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0.20"/>
+    </linearGradient>
+    <clipPath id="fclip">
+      <rect width="1200" height="84" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fclip)">
+    <rect width="1200" height="84" fill="url(#fbg)"/>
+    <path d="M0 54C240 24 440 76 680 46C920 18 1060 66 1200 40V84H0V54Z" fill="url(#fwave)"/>
+    <text x="600" y="47" text-anchor="middle" fill="#CBD5E1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.03em">
+      let&apos;s build reliable software together — gcastorina234@gmail.com
+    </text>
+  </g>
+</svg>
