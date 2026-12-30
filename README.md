@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="./assets/banner.svg" alt="Gianluca Castorina Banner" />
+  <img width="100%" src="./assets/banner.svg" alt="Gianluca Castorina — Full-Stack Engineer & Co-Founder @bycode-software" />
 
   <br />
 
@@ -8,41 +8,112 @@
   </a>
 
   <p>
-    <a href="https://bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Software-bycode.com.ar-0F172A?style=flat-square" alt="Bycode Software" /></a>
-    <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Studio-studio.bycode.com.ar-4F46E5?style=flat-square" alt="Bycode Studio" /></a>
-    <a href="https://github.com/bycode-software"><img src="https://img.shields.io/badge/GitHub-bycode--software-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Org" /></a>
-    <a href="mailto:gcastorina234@gmail.com"><img src="https://img.shields.io/badge/Email-gcastorina234%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+    <a href="https://bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Software-bycode.com.ar-0F172A?style=for-the-badge" alt="Bycode Software" /></a>
+    <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Bycode_Studio-studio.bycode.com.ar-4F46E5?style=for-the-badge" alt="Bycode Studio" /></a>
+    <a href="https://github.com/bycode-software"><img src="https://img.shields.io/badge/GitHub-bycode--software-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Org" /></a>
+    <a href="mailto:gcastorina234@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   </p>
 </div>
 
----
+<p align="center">
+  Co-Founder &amp; Full-Stack Engineer at <strong><a href="https://github.com/bycode-software">Bycode Software</a></strong>, based in Argentina.<br />
+  I design and ship <strong>multi-tenant SaaS platforms</strong>, resilient <strong>Go / Node.js / Java</strong> backends, and high-performance <strong>web &amp; mobile apps</strong> backed by <strong>PostgreSQL 19</strong>.
+</p>
 
-Co-Founder & Full-Stack Engineer at **[Bycode Software](https://github.com/bycode-software)**, based in Argentina. I design and ship **multi-tenant SaaS platforms**, resilient **Go / Node.js / Java** backends, and high-performance **web and mobile applications** backed by **PostgreSQL 19**. My focus is clean architecture, database-enforced isolation, predictable performance, and software that solves real operational problems.
-
-- Company: [bycode.com.ar](https://bycode.com.ar) · Custom Engineering: [studio.bycode.com.ar](https://studio.bycode.com.ar)
-- Organization: [github.com/bycode-software](https://github.com/bycode-software) · Contact: [gcastorina234@gmail.com](mailto:gcastorina234@gmail.com)
-
----
+<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ## Featured Work
 
-| Product | Domain | Overview | Links |
-| :--- | :--- | :--- | :--- |
-| **[DoctorChart](https://github.com/bycode-software/doctorchart)** | HealthTech SaaS | Multi-tenant medical practice management & EHR with PostgreSQL 19 RLS, immutable clinical snapshots, and deterministic PDF workflows | [Architecture](https://github.com/bycode-software/doctorchart) · [Website](https://doctorchart.bycode.com.ar) |
-| **[Pointly](https://github.com/bycode-software/pointly)** | Loyalty SaaS (B2B2C) | Multi-tenant customer loyalty platform with real-time PostgreSQL points ledger, expiration tracking, and passwordless customer wallet | [Architecture](https://github.com/bycode-software/pointly) · [Website](https://pointly.bycode.com.ar) |
-| **[Bycode Studio](https://github.com/bycode-software/bycode-studio)** | Custom Engineering | Ultra-fast landing pages, corporate websites, custom web platforms, cross-platform Expo mobile apps, and full-stack SaaS MVPs | [Overview](https://github.com/bycode-software/bycode-studio) · [Website](https://studio.bycode.com.ar) |
+<table>
+  <tr>
+    <td width="33%" valign="top" align="center">
+      <br />
+      <img src="./assets/dc-symbol.svg" width="44" height="44" alt="DoctorChart" />
+      <br /><br />
+      <strong>DoctorChart</strong><br />
+      <sub><code>HealthTech SaaS</code></sub>
+      <br /><br />
+      <p align="left">Multi-tenant EHR &amp; practice management with <strong>PostgreSQL 19 RLS</strong>, immutable clinical snapshots, and deterministic PDF workflows.</p>
+      <p>
+        <a href="https://github.com/bycode-software/doctorchart"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="DoctorChart Architecture" /></a>
+        <a href="https://doctorchart.bycode.com.ar"><img src="https://img.shields.io/badge/Website-08767B?style=flat-square" alt="DoctorChart Website" /></a>
+      </p>
+      <br />
+    </td>
+    <td width="33%" valign="top" align="center">
+      <br />
+      <img src="./assets/pointly-symbol.svg" width="44" height="44" alt="Pointly" />
+      <br /><br />
+      <strong>Pointly</strong><br />
+      <sub><code>Loyalty SaaS · B2B2C</code></sub>
+      <br /><br />
+      <p align="left">Customer loyalty &amp; rewards platform with a <strong>real-time PostgreSQL ledger</strong>, expiration tracking, and passwordless customer wallet.</p>
+      <p>
+        <a href="https://github.com/bycode-software/pointly"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="Pointly Architecture" /></a>
+        <a href="https://pointly.bycode.com.ar"><img src="https://img.shields.io/badge/Website-1A73E8?style=flat-square" alt="Pointly Website" /></a>
+      </p>
+      <br />
+    </td>
+    <td width="33%" valign="top" align="center">
+      <br />
+      <img src="./assets/studio-symbol.svg" width="44" height="44" alt="Bycode Studio" />
+      <br /><br />
+      <strong>Bycode Studio</strong><br />
+      <sub><code>Custom Engineering</code></sub>
+      <br /><br />
+      <p align="left">Ultra-fast landing pages, corporate websites, custom web platforms, cross-platform <strong>Expo</strong> mobile apps, and full-stack SaaS MVPs.</p>
+      <p>
+        <a href="https://github.com/bycode-software/bycode-studio"><img src="https://img.shields.io/badge/Overview-0F172A?style=flat-square&logo=github&logoColor=white" alt="Bycode Studio Overview" /></a>
+        <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Website-4F46E5?style=flat-square" alt="Bycode Studio Website" /></a>
+      </p>
+      <br />
+    </td>
+  </tr>
+</table>
 
----
+<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ## Tech Stack
 
-| Area | Technologies |
-| :--- | :--- |
-| **Backend** | ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) |
-| **Frontend & Mobile** | ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white) ![Expo](https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white) |
-| **Database** | ![PostgreSQL 19](https://img.shields.io/badge/PostgreSQL_19-4169E1?style=flat-square&logo=postgresql&logoColor=white) |
+<table>
+  <tr>
+    <td width="36%" align="center" valign="top">
+      <h4>Backend</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=dark&perline=4" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=light&perline=4" />
+        <img src="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=dark&perline=4" alt="Backend Stack" />
+      </picture>
+      <br /><br />
+      <sub>Go · Node.js · Java · Spring Boot</sub>
+    </td>
+    <td width="44%" align="center" valign="top">
+      <h4>Frontend &amp; Mobile</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=dark&perline=5" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=light&perline=5" />
+        <img src="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=dark&perline=5" alt="Frontend and Mobile Stack" />
+      </picture>
+      <br /><br />
+      <sub>TypeScript · Angular · Next.js · Astro · Expo</sub>
+    </td>
+    <td width="20%" align="center" valign="top">
+      <h4>Database</h4>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" />
+        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" />
+        <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL 19" />
+      </picture>
+      <br /><br />
+      <sub>PostgreSQL 19</sub>
+    </td>
+  </tr>
+</table>
 
----
+<br />
+<p align="center"><img src="./assets/divider.svg" width="100%" alt="" /></p>
 
 ## GitHub Activity
 
@@ -50,7 +121,7 @@ Co-Founder & Full-Stack Engineer at **[Bycode Software](https://github.com/bycod
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./profile-summary-card-output/github_dark/0-profile-details.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./profile-summary-card-output/default/0-profile-details.svg" />
-    <img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" width="95%" />
+    <img alt="Profile Details" src="./profile-summary-card-output/default/0-profile-details.svg" width="96%" />
   </picture>
   <br />
   <picture>
