@@ -29,7 +29,11 @@
   <tr>
     <td width="33%" valign="top" align="center">
       <br />
-      <img src="./assets/dc-symbol.svg" width="44" height="44" alt="DoctorChart" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/dc-symbol-white.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/dc-symbol.svg" />
+        <img src="./assets/dc-symbol.svg" width="44" height="44" alt="DoctorChart" />
+      </picture>
       <br /><br />
       <strong>DoctorChart</strong><br />
       <sub><code>HealthTech SaaS</code></sub>
@@ -43,7 +47,11 @@
     </td>
     <td width="33%" valign="top" align="center">
       <br />
-      <img src="./assets/pointly-symbol.svg" width="44" height="44" alt="Pointly" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/pointly-symbol-white.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/pointly-symbol.svg" />
+        <img src="./assets/pointly-symbol.svg" width="44" height="44" alt="Pointly" />
+      </picture>
       <br /><br />
       <strong>Pointly</strong><br />
       <sub><code>Loyalty SaaS · B2B2C</code></sub>
@@ -57,7 +65,11 @@
     </td>
     <td width="33%" valign="top" align="center">
       <br />
-      <img src="./assets/studio-symbol.svg" width="44" height="44" alt="Bycode Studio" />
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-symbol-white.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/studio-symbol.svg" />
+        <img src="./assets/studio-symbol.svg" width="44" height="44" alt="Bycode Studio" />
+      </picture>
       <br /><br />
       <strong>Bycode Studio</strong><br />
       <sub><code>Custom Engineering</code></sub>
@@ -81,32 +93,70 @@
   <tr>
     <td width="36%" align="center" valign="top">
       <h4>Backend</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=dark&perline=4" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=light&perline=4" />
-        <img src="https://skillicons.dev/icons?i=go,nodejs,java,spring&theme=dark&perline=4" alt="Backend Stack" />
-      </picture>
-      <br /><br />
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=go&theme=light" />
+          <img src="https://skillicons.dev/icons?i=go&theme=dark" width="40" height="40" alt="Go" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nodejs&theme=light" />
+          <img src="https://skillicons.dev/icons?i=nodejs&theme=dark" width="40" height="40" alt="Node.js" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java&theme=light" />
+          <img src="https://skillicons.dev/icons?i=java&theme=dark" width="40" height="40" alt="Java" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring&theme=light" />
+          <img src="https://skillicons.dev/icons?i=spring&theme=dark" width="40" height="40" alt="Spring Boot" />
+        </picture>
+      </p>
       <sub>Go · Node.js · Java · Spring Boot</sub>
     </td>
     <td width="44%" align="center" valign="top">
       <h4>Frontend &amp; Mobile</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=dark&perline=5" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=light&perline=5" />
-        <img src="https://skillicons.dev/icons?i=ts,angular,nextjs,astro,react&theme=dark&perline=5" alt="Frontend and Mobile Stack" />
-      </picture>
-      <br /><br />
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts&theme=light" />
+          <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="40" height="40" alt="TypeScript" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=angular&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=angular&theme=light" />
+          <img src="https://skillicons.dev/icons?i=angular&theme=dark" width="40" height="40" alt="Angular" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=nextjs&theme=light" />
+          <img src="https://skillicons.dev/icons?i=nextjs&theme=dark" width="40" height="40" alt="Next.js" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=astro&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=astro&theme=light" />
+          <img src="https://skillicons.dev/icons?i=astro&theme=dark" width="40" height="40" alt="Astro" />
+        </picture>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react&theme=light" />
+          <img src="https://skillicons.dev/icons?i=react&theme=dark" width="40" height="40" alt="Expo / React Native" />
+        </picture>
+      </p>
       <sub>TypeScript · Angular · Next.js · Astro · Expo</sub>
     </td>
     <td width="20%" align="center" valign="top">
       <h4>Database</h4>
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" />
-        <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" />
-        <img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="PostgreSQL 19" />
-      </picture>
-      <br /><br />
+      <p>
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" />
+          <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres&theme=light" />
+          <img src="https://skillicons.dev/icons?i=postgres&theme=dark" width="40" height="40" alt="PostgreSQL 19" />
+        </picture>
+      </p>
       <sub>PostgreSQL 19</sub>
     </td>
   </tr>
