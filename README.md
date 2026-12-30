@@ -39,11 +39,6 @@
       <sub><code>HealthTech SaaS</code></sub>
       <br /><br />
       <p align="left">Multi-tenant EHR &amp; practice management with <strong>PostgreSQL 19 RLS</strong>, immutable clinical snapshots, and deterministic PDF workflows.</p>
-      <p>
-        <a href="https://github.com/bycode-software/doctorchart"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="DoctorChart Architecture" /></a>
-        <a href="https://doctorchart.bycode.com.ar"><img src="https://img.shields.io/badge/Website-08767B?style=flat-square" alt="DoctorChart Website" /></a>
-      </p>
-      <br />
     </td>
     <td width="33%" valign="top" align="center">
       <br />
@@ -57,11 +52,6 @@
       <sub><code>Loyalty SaaS · B2B2C</code></sub>
       <br /><br />
       <p align="left">Customer loyalty &amp; rewards platform with a <strong>real-time PostgreSQL ledger</strong>, expiration tracking, and passwordless customer wallet.</p>
-      <p>
-        <a href="https://github.com/bycode-software/pointly"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="Pointly Architecture" /></a>
-        <a href="https://pointly.bycode.com.ar"><img src="https://img.shields.io/badge/Website-1A73E8?style=flat-square" alt="Pointly Website" /></a>
-      </p>
-      <br />
     </td>
     <td width="33%" valign="top" align="center">
       <br />
@@ -75,11 +65,20 @@
       <sub><code>Custom Engineering</code></sub>
       <br /><br />
       <p align="left">Ultra-fast landing pages, corporate websites, custom web platforms, cross-platform <strong>Expo</strong> mobile apps, and full-stack SaaS MVPs.</p>
-      <p>
-        <a href="https://github.com/bycode-software/bycode-studio"><img src="https://img.shields.io/badge/Overview-0F172A?style=flat-square&logo=github&logoColor=white" alt="Bycode Studio Overview" /></a>
-        <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Website-4F46E5?style=flat-square" alt="Bycode Studio Website" /></a>
-      </p>
-      <br />
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/bycode-software/doctorchart"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="DoctorChart Architecture" /></a><br />
+      <a href="https://doctorchart.bycode.com.ar"><img src="https://img.shields.io/badge/Website-08767B?style=flat-square" alt="DoctorChart Website" /></a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/bycode-software/pointly"><img src="https://img.shields.io/badge/Architecture-0F172A?style=flat-square&logo=github&logoColor=white" alt="Pointly Architecture" /></a><br />
+      <a href="https://pointly.bycode.com.ar"><img src="https://img.shields.io/badge/Website-1A73E8?style=flat-square" alt="Pointly Website" /></a>
+    </td>
+    <td width="33%" align="center" valign="middle">
+      <a href="https://github.com/bycode-software/bycode-studio"><img src="https://img.shields.io/badge/Overview-0F172A?style=flat-square&logo=github&logoColor=white" alt="Bycode Studio Overview" /></a><br />
+      <a href="https://studio.bycode.com.ar"><img src="https://img.shields.io/badge/Website-4F46E5?style=flat-square" alt="Bycode Studio Website" /></a>
     </td>
   </tr>
 </table>
