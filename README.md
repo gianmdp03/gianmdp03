@@ -54,13 +54,13 @@ I design, build, and ship production SaaS systems and custom web/mobile applicat
    - **Zero-Friction UX:** Passwordless customer wallet paired with a fast merchant console built for checkout-speed operations and push notification readiness.
    - **Stack:** `Go` · `Angular` · `TypeScript` · `PostgreSQL 19`
 
-4. **[Go Agent Skills](https://github.com/gianmdp03/go-agent-skills)** — *Open-Source Tooling*
+4. **NutriControl** — *Full-Stack Nutrition Clinic Management* *(Private Repository)*
 
-   Reusable Agent Skills for idiomatic **Go** backend development and **Spring Boot → Go** migrations, compatible with the Agent Skills specification.
+   End-to-end platform built for nutritionists to manage patients, anthropometric records, meal plans, and clinic follow-ups.
 
-5. **[Next Portfolio](https://github.com/gianmdp03/next-portfolio)** — *Multilingual Developer Portfolio*
-
-   Personal developer showcase built with **Next.js**, **React**, **TypeScript**, and **Tailwind CSS**.
+   - **Full-Stack Architecture:** Strongly typed REST API built with **Java & Spring Boot** paired with a responsive **Next.js & TypeScript** web interface.
+   - **Source Code:** Private repository; architecture and walkthroughs available upon request during technical interviews.
+   - **Stack:** `Java` · `Spring Boot` · `Next.js` · `TypeScript` · `PostgreSQL 19`
 
 ---
 
